@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Elements and Attributes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #0056b3;
+            text-align: center;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #007bff;
+            margin-top: 25px;
+        }
+        .example-box {
+            background-color: #eef5fc;
+            border-left: 4px solid #007bff;
+            padding: 12px 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #0056b3;
+            color: white;
+        }
+        .footer {
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 2px solid #ddd;
+            text-align: center;
+            font-weight: bold;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Heading Element with title attribute -->
+        <h1 title="Main Heading">HTML Elements & Attributes Webpage</h1>
+        
+        <p>Yeh webpage alag-alag <strong>HTML Elements</strong> aur unke <strong>Attributes</strong> ka live example dikhata hai.</p>
+
+        <!-- Section 1: Text & Formatting Elements -->
+        <h2>1. Text aur Formatting Elements</h2>
+        <div class="example-box">
+            <p>Yeh ek normal paragraph (<code>&lt;p&gt;</code>) hai.</p>
+            <p><b>Bold text</b>, <i>Italic text</i>, aur <u>Underlined text</u> ke examples.</p>
+            <p style="color: green; font-weight: bold;">Is paragraph mein 'style' attribute ka use kiya gaya hai.</p>
+        </div>
+
+        <!-- Section 2: Link (Anchor) Element with href & target attributes -->
+        <h2>2. Link Element (<code>&lt;a&gt;</code>)</h2>
+        <div class="example-box">
+            <p>Yahan <code>href</code> aur <code>target</code> attributes ka use hua hai:</p>
+            <a href="https://google.com" target="_blank" title="Google par jayein">Google Open Karein (New Tab)</a>
+        </div>
+
+        <!-- Section 3: Image Element with src, alt, width, height attributes -->
+        <h2>3. Image Element (<code>&lt;img&gt;</code>)</h2>
+        <div class="example-box">
+            <p>Isme <code>src</code>, <code>alt</code>, <code>width</code>, aur <code>height</code> attributes hain:</p>
+            <img src="https://placeholder.com" alt="Sample Placeholder Image" width="300" height="120">
+        </div>
+
+        <!-- Section 4: List Elements -->
+        <h2>4. List Elements (<code>&lt;ul&gt;</code> aur <code>&lt;ol&gt;</code>)</h2>
+        <div class="example-box">
+            <p><strong>Ordered List (<code>type="A"</code> attribute ke saath):</strong></p>
+            <ol type="A">
+                <li>HTML Structure</li>
+                <li>HTML Elements</li>
+                <li>HTML Attributes</li>
+            </ol>
+
+            <p><strong>Unordered List:</strong></p>
+            <ul>
+                <li>href Attribute</li>
+                <li>src Attribute</li>
+                <li>style Attribute</li>
+            </ul>
+        </div>
+
+        <!-- Section 5: Form & Input Elements with placeholder, type, required attributes -->
+        <h2>5. Input aur Form Elements</h2>
+        <div class="example-box">
+            <form>
+                <label for="username">Student Name:</label><br>
+                <input type="text" id="username" name="username" placeholder="Apna naam likhein" required><br><br>
+                
+                <input type="submit" value="Submit Karein">
+            </form>
+        </div>
+
+        <!-- Section 6: Summary Table -->
+        <h2>6. Common Elements & Attributes Summary</h2>
+        <table>
+            <tr>
+                <th>Element (Tag)</th>
+                <th>Common Attributes</th>
+                <th>Kaam (Purpose)</th>
+            </tr>
+            <tr>
+                <td><code>&lt;a&gt;</code></td>
+                <td><code>href</code>, <code>target</code></td>
+                <td>Webpage par link banane ke liye</td>
+            </tr>
+            <tr>
+                <td><code>&lt;img&gt;</code></td>
+                <td><code>src</code>, <code>alt</code>, <code>width</code></td>
+                <td>Image dikhane ke liye</td>
+            </tr>
+            <tr>
+                <td><code>&lt;input&gt;</code></td>
+                <td><code>type</code>, <code>placeholder</code>, <code>required</code></td>
+                <td>User se data lene ke liye</td>
+            </tr>
+        </table>
+
+        <!-- Student Details Footer -->
+        <div class="footer">
+            Created by: Shreyash Kumar | Admission No: 2026B15410162
+        </div>
+    </div>
+
+</body>
+</html>
